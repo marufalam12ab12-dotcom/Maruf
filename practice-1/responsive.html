@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            border: 2px solid black;
+            border-radius: 10px;
+            gap: 10px;
+            height: 100vh -10px;
+        }
+
+        .container h1{
+            background-color: gray;
+            height: 99vh;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        .container h2{
+                       background-color: gray;
+            height: 99vh;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        .box-1{
+            width: 30%;
+        }
+        .box-2{
+            width: 70%;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                
+                flex-direction: column;  
+                height: 100vh; 
+                
+            }
+            .box-1{
+                width: 100%;
+            }
+            .box-2{
+                width: 100%;
+            }
+            .container h1{
+                
+               height: 30vh;
+            }
+            .container h2{
+                height: 60vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box-1">
+            <h1>Left</h1>
+        </div>
+        <div class="box-2">
+            <h2>Right</h2>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            gap: 10px;
+        }
+        .box{
+            background-color: aqua;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        @media screen and (max-width:576px) {
+                .container{
+                    flex-direction: column-reverse;
+                }
+        }
+    </style>
+</head>
+<body>
+    <h1>Flexbox</h1>
+    <div class="container">
+        <div class="box">
+            <h3>First Box</h3>
+            <P>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quidem temporibus nulla modi similique tempore omnis odit, dolorum reiciendis rem earum.lorem20</P>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt autem aliquam dolorum exercitationem praesentium molestiae consectetur! Impedit assumenda animi ut dolorem blanditiis culpa eius. Nesciunt, fuga illo. Ea, id accusantium.</p>
+        </div>
+        <div class="box">
+            <h3>Second Box</h3>
+            <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis voluptatem doloremque repudiandae libero eos. Libero impedit mollitia deserunt ipsum velit.</P>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Suscipit obcaecati eius possimus amet earum in praesentium! Mollitia expedita asperiores, neque quibusdam distinctio explicabo inventore sunt repudiandae accusamus quisquam ipsam odit?</p>
+        </div>
+    </div>
+</body>
+</html>

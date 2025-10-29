@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container, .container-1{
+            display: flex;
+            gap: 5px;
+            
+        }
+        .food{
+            border: 2px solid gray;
+            border-left: none;
+        }
+        .container a, .container-1 a{
+            text-decoration: none;
+            background-color: green;
+        }
+        .container-1{
+            margin-top: 50px;
+        }
+        @media screen and (max-width:576px){
+                .container{
+                    flex-direction: column;
+                }    
+                .food{
+                    border: 2px solid gray;
+                }
+
+                .container-1{
+                    display: none;
+                }
+        }
+    </style>
+</head>
+<body>
+    <section>
+    <div class="container">
+            <img src="Animal.jpeg" alt="">
+        <div class="food">
+            <h1>Post Title will be here</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non totam ex harum libero iusto veniam? Nam aspernatur id numquam incidunt! Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae incidunt fugit dolores animi repellendus sequi possimus non a atque Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia placeat necessitatibus maxime tenetur eligendi a nihil! Ut repudiandae iusto ipsum.</p>
+            <a href="">Read More</a>
+        </div>
+    </div>
+    <div class="container-1">
+            <img src="Animal.jpeg" alt="">
+        <div class="food">
+            <h1>Post Title will be here</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non totam ex harum libero iusto veniam? Nam aspernatur id numquam incidunt! Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae incidunt fugit dolores animi repellendus sequi possimus non a atque Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia placeat necessitatibus maxime tenetur eligendi a nihil! Ut repudiandae iusto ipsum.</p>
+            <a href="">Read More</a>
+        </div>
+    </div>
+</body>
+</html>

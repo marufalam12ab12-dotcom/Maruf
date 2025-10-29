@@ -1,0 +1,90 @@
+header{
+    background-image: linear-gradient(to top, rgba(255,255,255,0.8), rgba(0,0,0,0.8));
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.new-year{
+    text-align: center;
+    color: white;
+    background-image: url('images/Banner Image.png');
+    max-width: 1320px;
+    height: 600px;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+}
+.new-year h3{
+    font-size: 32px;
+}
+.new-year h1{
+    font-size: 72px;
+    font-weight: 800px;
+
+}
+.discount{
+    text-align: center;
+    padding-top: 106px;
+    font-size: 88px;
+    font-weight: 600px;
+    color: #FF0000;
+}
+.deal{
+    color: #FF0000;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+.all{
+    font-size: 48px;
+    text-align: center;
+    font-weight: 600px;
+}
+.img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.img img{
+    width: 802px;
+    height: 500px;
+}
+.party{
+    padding-top: 100px;
+}
+.party-section{
+    background-image: url(images/Vectorrr.png);
+    background-repeat: no-repeat;
+    width: 1320px;
+    height: 600px;
+    margin: 0 auto;
+    
+}
+.party-section{
+    display: flex;
+    
+
+}
+.party-intro{
+    width: 550px;
+    margin: 126px auto 298px 126px;
+
+}
+
+.party-intro h1{
+    color: white;
+    font-size: 64px;
+}
+.party-intro p{
+    color: white;
+}
+.party-image img{
+    margin: 68px 138px 68px auto;
+}
+
+main {
+    display: grid;
+    gap: 20px;
+}

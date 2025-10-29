@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container-1, .container-2{
+            display: flex;
+            gap: 20px;
+        }
+        .container-2{
+            margin-top: 20px;
+        }
+        img{
+            border-radius: 10px;
+        }
+        @media screen and (max-width:576px) {
+                .container-1{
+                    flex-direction: column;
+                    gap: 0px;
+                }
+                .container-1 img{
+                    height: 190px;
+                }
+                .container-1 p, h1, .container-2 p, h1{
+                    font-size: 8px;
+                }
+                .container-2{
+                    flex-direction: column-reverse;
+                    margin-top: 5px;
+                    gap: 0px;
+                }
+                .container-2 img{
+                    height: 190px;
+                }
+        }
+    </style>
+</head>
+<body>
+    <div class="container-1">
+        
+        <img src="Animal.jpeg" alt=""></img>
+
+        <div class="task-5">
+            <h1>This is a Panda</h1>
+            <p class="p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere veniam architecto nam fugiat ipsum, exercitationem vero distinctio, 
+                pariatur cumque aliquid voluptatibus magnam obcaecati quo sed autem repellat! Eos nostrum vitae, 
+                magni dicta quam perferendis accusantium enim voluptas quaerat incidunt quos nemo, minus 
+                doloribus voluptates quasi iste ex. Officia optio, quis veniam, saepe soluta quibusdam cupiditate 
+                illum repudiandae officiis accusamus totam maiores at doloribus dolore, sunt inventore. Laudantium magni 
+                
+               
+            </p>
+        </div>
+    </div>
+    <div class="container-2">
+        <div class="task-5">
+            <h1>This is a Panda</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere veniam architecto nam fugiat ipsum, exercitationem vero distinctio, 
+                pariatur cumque aliquid voluptatibus magnam obcaecati quo sed autem repellat! Eos nostrum vitae, 
+                magni dicta quam perferendis accusantium enim voluptas quaerat incidunt quos nemo, minus 
+                doloribus voluptates quasi iste ex. Officia optio, quis veniam, saepe soluta quibusdam cupiditate 
+                illum repudiandae officiis accusamus totam maiores at doloribus dolore, sunt inventore. Laudantium magni 
+                
+            </p>
+         </div>
+            <img src="Animal.jpeg" alt=""></img>
+        
+    </div>
+</body>
+</html>

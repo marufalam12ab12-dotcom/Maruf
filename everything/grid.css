@@ -1,0 +1,9 @@
+#grid{
+    display: grid;
+    grid-template-columns: ;
+    grid-template-rows: ;
+    
+}
+.item{
+    border: 2px solid green;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        nav a{
+            text-decoration: none;
+            
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+        }
+        div{
+            display: flex;
+            gap: 20px;
+        }
+        .login-form{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 50%;
+            border: 2px solid salmon;
+            
+        }
+        .form-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid saddlebrown;
+            height: 90vh;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Profile</a>
+            <a href="">Blog</a>
+        </div>
+            <a href="">Login</a>
+            
+    </nav>
+    <br>
+    <br>
+    <section class="form-container">
+    <form action="" class="login-form">
+        <input type="email" placeholder="Your Email">
+        <input type="password" placeholder="Your password">
+        <input type="submit" value="Login">
+    </form>
+    </section>
+</body>
+</html>

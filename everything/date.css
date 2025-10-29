@@ -1,0 +1,27 @@
+body{
+    display: grid;
+    grid-template-columns: repeat(7,1fr); 
+    row-gap: 10px;
+    column-gap: 10px;
+}
+.date{
+    background-color: rgb(98, 155, 155);
+    border: 2px solid gray;
+    height: 50px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 30px;
+}
+.day{
+    background-color: gray;
+    border: 2px solid gainsboro;
+    border-radius: 15px;
+    height: 50px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

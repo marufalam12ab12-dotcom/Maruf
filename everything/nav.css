@@ -1,0 +1,24 @@
+
+nav> ul{
+    display: flex;
+    margin: 20px;
+    padding: 10px;
+}
+nav li{
+    list-style: none;
+    margin: 10px;
+}
+ a{
+    
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    background-color: red;
+}
+nav li .ul{
+    display: none;
+}
+nav li:hover .ul{
+    display: block;
+}
